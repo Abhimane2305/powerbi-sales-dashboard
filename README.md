@@ -1,5 +1,4 @@
 # powerbi-sales-dashboard
-Interactive Power BI sales dashboard
 # Sales Performance Dashboard – Power BI
 
 An interactive Power BI dashboard that analyses sales across regions,
